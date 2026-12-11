@@ -2,6 +2,8 @@
 
 Atatürk Üniversitesi öğrencisiyim. Web, mobil ve veritabanı projeleri geliştiriyorum; her ay GitHub'a yeni bir proje ekliyorum.
 
+🌐 **Kişisel sitem:** https://talhacdc07-prog.github.io/
+
 ## Çalıştığım teknolojiler
 PHP · MS SQL Server · JavaScript · Flutter/Dart · Supabase · Firebase · Android
 
